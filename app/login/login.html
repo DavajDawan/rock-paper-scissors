@@ -1,0 +1,10 @@
+<h2>Logga in</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <input type="text" placeholder="Användarnamn" formControlName="username" />
+  <div *ngIf="form.controls['username'].invalid && form.controls['username'].touched">
+    <small *ngIf="form.controls['username'].errors?.['required']"> Användarnamn krävs </small>
+  </div>
+
+  <button type="submit" [disabled]="form.invalid">Logga in</button>
+</form>

@@ -1,0 +1,15 @@
+<div>
+  <h2>Välkommen {{ username }}</h2>
+  <p>Du valde: {{ playerChoice }}</p>
+  <p>CPU valde: {{ cpuChoice }}</p>
+  <p>Resultat: {{ result }}</p>
+
+  <h3>Poäng: {{ score }}</h3>
+  <p>Session High Score: {{ sessionHighScore }}</p>
+  <p>Sparat High Score: {{ savedHighScore }}</p>
+</div>
+<main>
+  <button (click)="play('rock')">🪨</button>
+  <button (click)="play('paper')">📄</button>
+  <button (click)="play('scissors')">✂️</button>
+</main>
